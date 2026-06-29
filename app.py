@@ -17,7 +17,7 @@ from rag import build_context, build_prompts
 
 
 st.set_page_config(
-    page_title="SA Health Governance RAG Assistant",
+    page_title="SA Health Policy Knowledge Assistant",
     page_icon="🏥",
     layout="wide",
 )
@@ -28,7 +28,7 @@ def get_llm():
     return load_llm()
 
 
-st.title("🏥 Offline SA Health Governance RAG Assistant")
+st.title("🏥 SA Health Policy Knowledge Assistant")
 
 st.write(
     "Ask questions about the SA Health policy documents loaded into your local RAG system. "
