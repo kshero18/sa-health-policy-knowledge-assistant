@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# VS Code local settings
+.vscode/
+
+# Local models
+models/*
+!models/.gitkeep
+
+# Raw PDFs
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed generated files
+data/processed/*
+!data/processed/.gitkeep
+
+# Screenshots / local images
+Screenshot*.png
+*.png
+
+# Caches
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

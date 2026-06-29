@@ -1,0 +1,11 @@
+doc_id,title,type,status,local_path,source_url,parent_doc,notes
+privacy_policy_v3_1,SA Health Privacy Policy v3.1,policy,downloaded,data/raw/sa_health_privacy_policy_v3_1.pdf,,,"Main seed document. Approved 23 June 2025."
+privacy_guideline,SA Health Privacy Guideline,guideline,to_download,data/raw/privacy_guideline.pdf,,privacy_policy_v3_1,"Listed as supporting document."
+privacy_impact_assessment_tool,SA Health Privacy Impact Assessment Tool,tool,to_download,data/raw/privacy_impact_assessment_tool.pdf,,privacy_policy_v3_1,"Listed as supporting document and required for new projects involving personal information."
+consent_policy,SA Health Consent Policy,policy,to_download,data/raw/consent_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+information_security_policy,SA Health Information Security Policy,policy,to_download,data/raw/information_security_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+freedom_of_information_policy,SA Health Freedom of Information Policy,policy,to_download,data/raw/freedom_of_information_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+patient_incident_open_disclosure,Patient Incident Management and Open Disclosure Policy,policy,to_download,data/raw/patient_incident_open_disclosure_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+personal_information_data_breaches,Personal Information Data Breaches Guideline,guideline,to_download,data/raw/personal_information_data_breaches_guideline.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+protective_security_policy,Protective Security Policy,policy,to_download,data/raw/protective_security_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
+workplace_surveillance_policy,Workplace Surveillance Policy,policy,to_download,data/raw/workplace_surveillance_policy.pdf,,privacy_policy_v3_1,"Listed as mandatory related document."
