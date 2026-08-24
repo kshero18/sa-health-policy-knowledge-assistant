@@ -6,6 +6,10 @@ The project combines PDF ingestion, semantic search, a local language model, and
 
 > **Note:** This is a learning and portfolio project. It is not a medical diagnosis, treatment, triage, or emergency advice system.
 
+## Demo
+
+![SA Health Policy Knowledge Assistant](docs/demo.png)
+
 ## Why I Built This
 
 Healthcare organisations have large collections of policies, guidelines, and governance documents. Finding specific information can mean manually searching through multiple PDFs, while general-purpose language models can produce answers that are not supported by the relevant policy documents.
