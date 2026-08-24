@@ -132,6 +132,9 @@ sa-health-policy-knowledge-assistant/
 ├── README.md
 ├── requirements.txt
 │
+├── docs/
+│   └── app-demo.png
+│
 ├── data/
 │   ├── raw/
 │   │   └── .gitkeep
