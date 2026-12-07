@@ -43,6 +43,10 @@ def load_embedding_model():
 def retrieve(query: str, top_k: int = 5) -> list[dict]:
     index = load_index()
     chunks = load_chunks()
+    if index.ntotal != len(chunks):
+        raise ValueError("The FAISS index and chunk metadata do not match. Rebuild the index.")
+    if not chunks:
+        return []
     model = load_embedding_model()
 
     query_embedding = model.encode(
