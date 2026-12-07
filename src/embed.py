@@ -27,6 +27,8 @@ def main():
         chunks = json.load(f)
 
     texts = [chunk["text"] for chunk in chunks]
+    if not texts:
+        raise ValueError("No text chunks found. Add policy PDFs and rerun ingestion and chunking.")
 
     print(f"Loaded {len(texts)} chunks")
 
